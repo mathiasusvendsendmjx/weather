@@ -14,7 +14,7 @@
 body {
   height: 100vh;
   margin: auto;
-  background-color: #736357;
+  background-color: #aec2e4;
   overflow: hidden;
 }
 
@@ -58,6 +58,7 @@ body {
   align-items: center;
   font: 24px "Bagel", sans-serif;
   object-fit: contain;
+  color: #2E3557;
 }
 
 /* ORDER BOX --------------------------------------------------- */
@@ -71,6 +72,7 @@ body {
   padding-left: 20px;
   overflow-y: auto;
   font: 12px "Bagel", sans-serif;
+  color: #2E3557;
 }
 
 /* MAKE ORDER ITEMS STACK VERTICALLY */
@@ -120,11 +122,12 @@ body {
 
 .weather-button {
   background-color: #f8fafe;
-  border: 2px solid #736357;
+  border: 2px solid   #2E3557;
   border-radius: 10px;
   cursor: pointer;
   font: 24px "Bagel", sans-serif;
   transition: background 0.3s, color 0.3s, border-color 0.3s;
+    color: #2E3557;
 }
 
 .weather-button:hover {
