@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: "Bagel";
-  src: url("./font/BagelFatOne-Regular.ttf") format("truetype");
+  src: url("/font/BagelFatOne-Regular.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
@@ -52,13 +52,13 @@ body {
   border: 10px solid #f8fafe;
   border-radius: 20px;
   width: 100%;
-  height: 40%;              /* <- Logo takes 40% of left side */
+  height: 40%; /* <- Logo takes 40% of left side */
   display: flex;
   justify-content: center;
   align-items: center;
   font: 24px "Bagel", sans-serif;
   object-fit: contain;
-  color: #2E3557;
+  color: #2e3557;
 }
 
 /* ORDER BOX --------------------------------------------------- */
@@ -68,11 +68,11 @@ body {
   border: 10px solid #f8fafe;
   border-radius: 20px;
   width: 100%;
-  height: 60%;              /* <- Order takes remaining 60% */
+  height: 60%; /* <- Order takes remaining 60% */
   padding-left: 20px;
   overflow-y: auto;
   font: 12px "Bagel", sans-serif;
-  color: #2E3557;
+  color: #2e3557;
 }
 
 /* MAKE ORDER ITEMS STACK VERTICALLY */
@@ -80,7 +80,6 @@ body {
   display: block;
   font: 12px "Bagel", sans-serif;
 }
-
 
 /* RIGHT SIDE --------------------------------------------------- */
 
@@ -122,12 +121,12 @@ body {
 
 .weather-button {
   background-color: #f8fafe;
-  border: 2px solid   #2E3557;
+  border: 2px solid #2e3557;
   border-radius: 10px;
   cursor: pointer;
   font: 24px "Bagel", sans-serif;
   transition: background 0.3s, color 0.3s, border-color 0.3s;
-    color: #2E3557;
+  color: #2e3557;
 }
 
 .weather-button:hover {
