@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: "Bagel";
-  src: url("/font/BagelFatOne-Regular.ttf") format("truetype");
+  src: url("/public/font/BagelFatOne-Regular.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
